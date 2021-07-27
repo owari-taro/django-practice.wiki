@@ -5,3 +5,8 @@ Welcome to the django-practice wiki!
 
 
 
+
+## references
+・how to write constratins when  using many-to-many
+https://docs.djangoproject.com/en/2.2/ref/signals/#m2m-changed
+https://stackoverflow.com/questions/50120079/django-signals-on-many-to-many-change
