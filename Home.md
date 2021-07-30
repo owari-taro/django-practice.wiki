@@ -10,3 +10,7 @@ Welcome to the django-practice wiki!
 ・how to write constratins when  using many-to-many
 https://docs.djangoproject.com/en/2.2/ref/signals/#m2m-changed
 https://stackoverflow.com/questions/50120079/django-signals-on-many-to-many-change
+
+・how to use mock in unittest
+https://stackoverflow.com/questions/52647476/python-unit-test-assert-called-with-partial
+https://stackoverflow.com/questions/15763394/mocking-two-functions-with-patch-for-a-unit-test
