@@ -14,3 +14,5 @@ https://stackoverflow.com/questions/50120079/django-signals-on-many-to-many-chan
 ・how to use mock in unittest
 https://stackoverflow.com/questions/52647476/python-unit-test-assert-called-with-partial
 https://stackoverflow.com/questions/15763394/mocking-two-functions-with-patch-for-a-unit-test
+・create response with content for test
+https://stackoverflow.com/questions/40361308/create-a-functioning-response-object
