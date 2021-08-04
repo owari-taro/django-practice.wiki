@@ -1,6 +1,6 @@
 Welcome to the django-practice wiki!
 ## models tips
-・fixtures(mainly for unittest)
+・fixtures(mainly for unittest)  
 ・[unittest examples](https://github.com/owari-taro/django-practice/blob/master/django_for_apis/custom_book_store/books/tests.py)
 
 
@@ -15,4 +15,6 @@ https://stackoverflow.com/questions/50120079/django-signals-on-many-to-many-chan
 https://stackoverflow.com/questions/52647476/python-unit-test-assert-called-with-partial
 https://stackoverflow.com/questions/15763394/mocking-two-functions-with-patch-for-a-unit-test
 ・create response with content for test
-https://stackoverflow.com/questions/40361308/create-a-functioning-response-object
+https://stackoverflow.com/questions/40361308/create-a-functioning-response-object    
+・django's session at unittest
+https://stackoverflow.com/questions/38205186/django-unittest-setting-session-variable
