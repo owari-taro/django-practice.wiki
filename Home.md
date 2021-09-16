@@ -15,8 +15,7 @@ https://stackoverflow.com/questions/50120079/django-signals-on-many-to-many-chan
 https://stackoverflow.com/questions/52647476/python-unit-test-assert-called-with-partial
 https://stackoverflow.com/questions/15763394/mocking-two-functions-with-patch-for-a-unit-test
 ・create response with content for test
-
-・[how to romove many to many relationship](https://stackoverflow.com/questions/6333068/django-removing-object-from-manytomany-relationship)
 https://stackoverflow.com/questions/40361308/create-a-functioning-response-object    
 ・django's session at unittest
 https://stackoverflow.com/questions/38205186/django-unittest-setting-session-variable
+・[how to remove many to many relationship](https://stackoverflow.com/questions/6333068/django-removing-object-from-manytomany-relationship)
