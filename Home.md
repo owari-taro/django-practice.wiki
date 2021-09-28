@@ -18,5 +18,5 @@ https://stackoverflow.com/questions/15763394/mocking-two-functions-with-patch-fo
 https://stackoverflow.com/questions/40361308/create-a-functioning-response-object    
 ・django's session at unittest
 https://stackoverflow.com/questions/38205186/django-unittest-setting-session-variable  
-・[how to remove many to many relationship](https://stackoverflow.com/questions/6333068/django-removing-object-from-manytomany-relationship)
+・[how to remove many to many relationship](https://stackoverflow.com/questions/6333068/django-removing-object-from-manytomany-relationship)  
 ・[password validator](https://docs.djangoproject.com/en/3.2/topics/auth/passwords/#password-validation)
