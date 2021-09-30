@@ -18,5 +18,5 @@ https://stackoverflow.com/questions/15763394/mocking-two-functions-with-patch-fo
 ・[django's session at unittest]
 (https://stackoverflow.com/questions/38205186/django-unittest-setting-session-variable)  
 ・[how to remove many to many relationship](https://stackoverflow.com/questions/6333068/django-removing-object-from-manytomany-relationship)  
-・[password validator](https://docs.djangoproject.com/en/3.2/topics/auth/passwords/#password-validation)
+・[password validator](https://docs.djangoproject.com/en/3.2/topics/auth/passwords/#password-validation)  
 ・[custom-admin-command(official doc)](https://docs.djangoproject.com/en/1.10/howto/custom-management-commands/#django.core.management.BaseCommand.add_arguments)
