@@ -1,4 +1,8 @@
 Welcome to the django-practice wiki!
+## ubuntu setup
+[pyenv+wsl2](https://qiita.com/neruoneru/items/1107bcdca7fa43de673d)
+
+
 ## models tips
 ・fixtures(mainly for unittest)  
 ・[unittest examples](https://github.com/owari-taro/django-practice/blob/master/django_for_apis/custom_book_store/books/tests.py)
